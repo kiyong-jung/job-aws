@@ -4,7 +4,7 @@
 
 **[데모 써 보기](https://kiyong-jung.github.io/job-aws/)** · [1분 13초 영상](https://kiyong-jung.github.io/job-aws/video/)
 
-![12주 계획 화면](docs/images/4-plan.webp)
+[![홈 화면. 누르면 데모가 열립니다](docs/images/0-home.webp)](https://kiyong-jung.github.io/job-aws/)
 
 AI Bootcamp Innovation Challenger 2026 최우수상 (한국산업기술진흥원장상)
 
@@ -32,7 +32,9 @@ AWS Forward Deployed Engineer 공고를 넣은 결과입니다. 데모에서 "AW
 
 ### 4. 한 주 공부 시간에 맞춰 12주로 나눕니다
 
-맨 위 화면입니다. 주 14시간이면 작업 10개 중 8개가 들어가고 2개는 미룹니다. 시험 기간은 비워 둡니다.
+주 14시간이면 작업 10개 중 8개가 들어가고 2개는 미룹니다. 시험 기간은 비워 둡니다.
+
+![12주 계획 화면](docs/images/4-plan.webp)
 
 ### 5. 공고 문장마다 면접 질문을 붙입니다
 
